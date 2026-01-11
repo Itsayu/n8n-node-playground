@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-main: #f8fafc;
+    --node-bg: #ffffff;
+    --node-border: #e2e8f0;
+    --node-text: #1e293b;
+    --node-accent: #6366f1;
+    --input-bg: #f1f5f9;
+    --handle-border: #818cf8;
+  }
+
+  [data-theme='dark'] {
+    --bg-main: #0f172a;
+    --node-bg: #1e293b;
+    --node-border: #334155;
+    --node-text: #f1f5f9;
+    --node-accent: #818cf8;
+    --input-bg: #0f172a;
+    --handle-border: #c7d2fe;
+  }
+}
+
+body {
+  @apply bg-[var(--bg-main)] text-[var(--node-text)] transition-colors duration-300;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Custom scrollbar for the toolbar */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
